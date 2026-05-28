@@ -1,6 +1,5 @@
 ## Hi there 👋
-ตามหาคนที่ชื่อ ยุ้ย
-
+Editing.. later
 <!--
 **JaKKrit2006/JaKKrit2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
